@@ -1,0 +1,897 @@
+# English translation for the subtitleOCR NVDA add-on.
+#
+# The source strings are Simplified Chinese; NVDA loads this catalog when its
+# interface language is English. Run tools/catalog_check.py after editing.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: subtitleOCR 0.9.8\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid " 副本"
+msgstr " copy"
+
+msgid "CPU"
+msgstr "CPU"
+
+msgid "CPU 线程数（0 为自动）"
+msgstr "CPU threads (0 = automatic)"
+
+msgid "CPU（Windows OCR 不使用显卡）"
+msgstr "CPU (Windows OCR does not use the graphics card)"
+
+msgid "OCR 模型加载失败：{error}"
+msgstr "The OCR model could not be loaded: {error}"
+
+msgid "Windows OCR"
+msgstr "Windows OCR"
+
+msgid "Windows OCR 没有返回结果"
+msgstr "Windows OCR returned no result"
+
+msgid "Windows OCR 识别失败：{error}"
+msgstr "Windows OCR failed: {error}"
+
+msgid "Windows OCR 语言"
+msgstr "Windows OCR language"
+
+msgid "Windows OCR 超时"
+msgstr "Windows OCR timed out"
+
+msgid "[临时] "
+msgstr "[temporary] "
+
+msgid "{header}（临时方案）"
+msgstr "{header} (temporary)"
+
+msgid "{label}：{name}"
+msgstr "{label}: {name}"
+
+msgid "{label}：{percent}%"
+msgstr "{label}: {percent}%"
+
+msgid "{label}：{percent}%，{edge} {pixels} 像素"
+msgstr "{label}: {percent}%, {pixels} pixels {edge}"
+
+msgid "{label}：{percent}%，{pixels} 像素"
+msgstr "{label}: {percent}%, {pixels} pixels"
+
+msgid "{label}：{percent}%，距{side}左侧 {pixels} 像素"
+msgstr "{label}: {percent}%, {pixels} pixels from the left side of {side}"
+
+msgid "{label}：{percent}%，距{side}顶部 {pixels} 像素"
+msgstr "{label}: {percent}%, {pixels} pixels from the top of {side}"
+
+msgid "{label}：已经到达可调范围边界"
+msgstr "{label}: the limit of the adjustable range has been reached"
+
+msgid "{name}。区域 左 {left}% 上 {top}% 右 {right}% 下 {bottom}%"
+msgstr "{name}. Region left {left}%, top {top}%, right {right}%, bottom {bottom}%"
+
+msgid "{name}（默认）"
+msgstr "{name} (default)"
+
+msgid "{name}，区域 左 {left}% 上 {top}% 宽 {width}% 高 {height}%"
+msgstr "{name}, region left {left}%, top {top}%, width {width}%, height {height}%"
+
+msgid "{text}\n临时方案。可以保存为永久方案。"
+msgstr "{text}\nTemporary scheme. It can be saved as a permanent scheme."
+
+msgid "{text}\n临时方案，基于“{base}”。可以保存为永久方案，或还原为基准方案的设置。"
+msgstr "{text}\nTemporary scheme based on “{base}”. It can be saved as a permanent scheme, or reverted to the settings of its base scheme."
+
+msgid "{title}（临时方案）"
+msgstr "{title} (temporary)"
+
+msgid "{value}。{hint}"
+msgstr "{value}. {hint}"
+
+msgid "{value}。左右键换项目，上下键调整，Shift 加速，回车保存，Esc 退出。"
+msgstr "{value}. Left and Right select an item, Up and Down adjust it, Shift accelerates, Enter saves, Escape closes."
+
+msgid "{value}（已转为临时方案，原方案不变）"
+msgstr "{value} (now a temporary scheme; the original is unchanged)"
+
+msgid "上"
+msgstr "Top"
+
+msgid "上下边距（像素）"
+msgstr "Vertical margin (pixels)"
+
+msgid "上移"
+msgstr "Move up"
+
+msgid "上调上移，下调下移"
+msgstr "Up moves it up, Down moves it down"
+
+msgid "上调变宽，下调变窄"
+msgstr "Up widens it, Down narrows it"
+
+msgid "上调变高，下调变矮"
+msgstr "Up makes it taller, Down makes it shorter"
+
+msgid "上调右移，下调左移"
+msgstr "Up moves it right, Down moves it left"
+
+msgid "上调左移，下调右移"
+msgstr "Up moves it left, Down moves it right"
+
+msgid "上边缘"
+msgstr "Top edge"
+
+msgid "下移"
+msgstr "Move down"
+
+msgid "下边缘"
+msgstr "Bottom edge"
+
+msgid "不可用：{reason}"
+msgstr "Unavailable: {reason}"
+
+msgid "临时方案已保存为永久方案：{name}"
+msgstr "The temporary scheme was saved as a permanent scheme: {name}"
+
+msgid "临时方案已还原为基准方案的设置"
+msgstr "The temporary scheme was restored to the settings of its base scheme"
+
+msgid "亮橙"
+msgstr "Bright orange"
+
+msgid "亮粉"
+msgstr "Bright pink"
+
+msgid "亮紫"
+msgstr "Bright purple"
+
+msgid "亮红"
+msgstr "Bright red"
+
+msgid "亮绿"
+msgstr "Bright green"
+
+msgid "亮蓝"
+msgstr "Bright blue"
+
+msgid "亮青"
+msgstr "Bright cyan"
+
+msgid "亮黄"
+msgstr "Bright yellow"
+
+msgid "优先使用 Windows 图形捕获（视频兼容模式）"
+msgstr "Prefer Windows Graphics Capture (video compatibility mode)"
+
+msgid "低内存模式（关闭内存池、减少线程、降低检测精度）"
+msgstr "Low memory mode (no memory pool, fewer threads, lower detection size)"
+
+msgid "使用 GPU 加速"
+msgstr "Use GPU acceleration"
+
+msgid "使用 Windows 10/11 自带的文字识别功能，无需模型文件，但需要系统安装对应的 OCR 语言包；不使用显卡加速。"
+msgstr "Uses the recognizer built into Windows 10/11. It needs no model files, but requires the corresponding OCR language pack, and does not use graphics-card acceleration."
+
+msgid "使用并打开区域编辑"
+msgstr "Use and open the region editor"
+
+msgid "使用自行转换的模型目录，目录中需包含 det.onnx、rec.onnx 和 dict.txt。"
+msgstr "Uses a model directory of your own; it must contain det.onnx, rec.onnx and dict.txt."
+
+msgid "使用该区域并继续识别"
+msgstr "Use this region and resume recognition"
+
+msgid "保存临时方案为永久方案"
+msgstr "Save temporary scheme as permanent"
+
+msgid "保存临时方案为永久方案…"
+msgstr "Save temporary scheme as permanent…"
+
+msgid "保存并关闭"
+msgstr "Save and close"
+
+msgid "共识别到 {count} 行。上下键浏览，回车使用当前行。第一行：{text}"
+msgstr "{count} lines recognized. Use Up and Down to browse and Enter to use the current line. First line: {text}"
+
+msgid "关"
+msgstr "Off"
+
+msgid "关闭"
+msgstr "Close"
+
+msgid "内存占用上限（MB，超过后自动停止）"
+msgstr "Memory limit (MB; recognition stops when exceeded)"
+
+msgid "内存占用过高（{usage} MB），已停止字幕识别"
+msgstr "Memory use is too high ({usage} MB); subtitle recognition has been stopped"
+
+msgid "内置运行库缺失，请先运行 tools/fetch_vendor.py 并重新构建插件"
+msgstr "The bundled runtime is missing; run tools/fetch_vendor.py and rebuild the add-on"
+
+msgid "再按一次删除，将删除方案“{name}”"
+msgstr "Press Delete again to delete the scheme “{name}”"
+
+msgid "切换识别模型"
+msgstr "Switch the recognition model"
+
+msgid "删除"
+msgstr "Delete"
+
+msgid "刷新与播报"
+msgstr "Refresh and speech"
+
+msgid "刷新与识别"
+msgstr "Refresh and recognition"
+
+msgid "刷新间隔（毫秒）"
+msgstr "Refresh interval (ms)"
+
+msgid "区域上下高度"
+msgstr "Region height"
+
+msgid "区域基准"
+msgstr "Region reference"
+
+msgid "区域左右宽度"
+msgstr "Region width"
+
+msgid "区域编辑时实时预览识别结果"
+msgstr "Live recognition preview in the region editor"
+
+msgid "区域编辑：保存并退出"
+msgstr "Region editing: save and leave"
+
+msgid "区域编辑：取消并退出"
+msgstr "Region editing: cancel and leave"
+
+msgid "区域（百分比）"
+msgstr "Region (percent)"
+
+msgid "去重与播报"
+msgstr "De-duplication and speech"
+
+msgid "取消"
+msgstr "Cancel"
+
+msgid "变化阈值（百分比）"
+msgstr "Change threshold (percent)"
+
+msgid "变化阈值（百分比，越大越不灵敏）"
+msgstr "Change threshold (percent; a larger value is less sensitive)"
+
+msgid "另一个插件已加载不同版本的 {name}，无法安全使用内置 OCR"
+msgstr "Another add-on has already loaded a different version of {name}; the built-in OCR cannot be used safely"
+
+msgid "可用"
+msgstr "Available"
+
+msgid "右边缘"
+msgstr "Right edge"
+
+msgid "品红"
+msgstr "Magenta"
+
+msgid "在 NVDA 日志中记录识别详情"
+msgstr "Log recognition details to the NVDA log"
+
+msgid "基本"
+msgstr "Basics"
+
+msgid "复制"
+msgstr "Duplicate"
+
+msgid "外描边粗细（像素，0 为不描边）"
+msgstr "Outline thickness (pixels, 0 = no outline)"
+
+msgid "天蓝"
+msgstr "Sky blue"
+
+msgid "字典文件内容异常"
+msgstr "The dictionary file is invalid"
+
+msgid "字幕区域编辑"
+msgstr "Subtitle region editor"
+
+msgid "字幕未变化时暂停 OCR（毫秒，0 为不暂停）"
+msgstr "Pause OCR while the subtitle is unchanged (ms, 0 = never pause)"
+
+msgid "字幕识别"
+msgstr "Subtitle OCR"
+
+msgid "字幕识别已停止"
+msgstr "Subtitle recognition stopped"
+
+msgid "字幕识别已开始。当前模型：{model}"
+msgstr "Subtitle recognition started. Current model: {model}"
+
+msgid "字幕识别已开始。当前模型：{model}。运行方式：{mode}"
+msgstr "Subtitle recognition started. Current model: {model}. Runtime: {mode}"
+
+msgid "字幕识别插件未加载"
+msgstr "The subtitle OCR add-on is not loaded"
+
+msgid "字幕识别未能开始：{error}"
+msgstr "Subtitle recognition could not start: {error}"
+
+msgid "宽"
+msgstr "Width"
+
+msgid "导入"
+msgstr "Import"
+
+msgid "导入失败：{error}"
+msgstr "Import failed: {error}"
+
+msgid "导出"
+msgstr "Export"
+
+msgid "导出失败：{error}"
+msgstr "Export failed: {error}"
+
+msgid "将采用：左 {left}% 上 {top}% 宽 {width}% 高 {height}%。回车继续，Esc 取消。"
+msgstr "Will apply: left {left}%, top {top}%, width {width}%, height {height}%. Press Enter to continue, Escape to cancel."
+
+msgid "屏幕"
+msgstr "Screen"
+
+msgid "屏幕幕帘或放大镜未能自动恢复，请手动开启"
+msgstr "The screen curtain or magifier could not be restored automatically, please turn it back on"
+
+msgid "左"
+msgstr "Left"
+
+msgid "左右边距（像素）"
+msgstr "Horizontal margin (pixels)"
+
+msgid "左右键选择项目，上下键调整；在“识别方案”上用上下键切换方案。右边缘上调向右、下调向左；其它边缘和整体位置上调向上或向左，下调相反。宽高：上调变大，下调变小。按住 Shift 加速。回车保存并继续识别，Esc 取消。"
+msgstr "Left and Right select an item, Up and Down adjust it; on the recognition scheme item, Up and Down switch schemes. Up on the right edge moves it right and Down moves it left; other edges and the position move up or left on Up and the opposite on Down. Width and height grow on Up and shrink on Down. Hold Shift to move faster. Enter saves and resumes recognition; Escape cancels."
+
+msgid "左边缘"
+msgstr "Left edge"
+
+msgid "已临时关闭屏幕幕帘，停止识别后自动恢复"
+msgstr "The Screen Curtain has been suspended and will be restored when recognition stops"
+
+msgid "已临时关闭放大镜，停止识别后自动恢复"
+msgstr "Magnifier turned off temporarily; it will be restored when recognition stops"
+
+msgid "已使用第 {index} 行作为临时方案，正在继续识别。可进入区域编辑继续微调。"
+msgstr "Line {index} is now the temporary region; recognition continues. Open the region editor to adjust it further."
+
+msgid "已全屏显示微信收款二维码。按 Esc 或回车关闭。"
+msgstr "The WeChat payment QR code is now shown full screen. Press Esc or Enter to close."
+
+msgid "已删除方案：{name}"
+msgstr "Scheme deleted: {name}"
+
+msgid "已导入 {count} 个方案"
+msgstr "{count} schemes imported"
+
+msgid "已导出到 {path}"
+msgstr "Exported to {path}"
+
+msgid "已恢复内置方案“{name}”的默认区域"
+msgstr "The default region of the built-in scheme “{name}” was restored"
+
+msgid "开"
+msgstr "On"
+
+msgid "开始或停止字幕识别"
+msgstr "Start or stop subtitle recognition"
+
+msgid "开始识别时临时关闭屏幕幕帘，停止识别后自动恢复"
+msgstr "Suspend the Screen Curtain while recognizing and restore it afterwards"
+
+msgid "开始识别时临时关闭放大镜，停止识别后自动恢复"
+msgstr "Turn the magnifier off while recognising, and restore it afterwards"
+
+msgid "当前 onnxruntime 没有 DirectML 提供程序，无法使用显卡加速"
+msgstr "This onnxruntime build has no DirectML provider, so graphics-card acceleration is unavailable"
+
+msgid "当前方案不是内置方案，无法恢复默认区域"
+msgstr "The current scheme is not a built-in one, so its default region cannot be restored"
+
+msgid "当前方案：{name}"
+msgstr "Current scheme: {name}"
+
+msgid "当前显示器"
+msgstr "current monitor"
+
+msgid "当前模型：{name}，{state}"
+msgstr "Current model: {name}, {state}"
+
+msgid "当前窗口"
+msgstr "current window"
+
+msgid "当前运行库不支持显卡加速，请把“使用 GPU 加速”改为自动或关闭"
+msgstr "The bundled runtime does not support graphics-card acceleration; set “Use GPU acceleration” to Automatic or Off"
+
+msgid "微信收款二维码"
+msgstr "WeChat payment QR code"
+
+msgid "忽略正则（可留空）"
+msgstr "Ignore pattern (regular expression, may be empty)"
+
+msgid "性能与内存"
+msgstr "Performance and memory"
+
+msgid "恢复内置区域"
+msgstr "Restore built-in region"
+
+msgid "恢复内置区域失败"
+msgstr "Restoring the built-in region failed"
+
+msgid "恢复默认设置"
+msgstr "Restore defaults"
+
+msgid "感谢支持"
+msgstr "Thank you for your support"
+
+msgid "截图数据长度不足"
+msgstr "The captured image is too short"
+
+msgid "打开字幕识别设置"
+msgstr "Open the subtitle OCR settings"
+
+msgid "打开微信扫一扫，扫描屏幕上的收款二维码。按 Esc 或回车关闭。"
+msgstr "Open WeChat and use Scan to scan the payment QR code on the screen. Press Esc or Enter to close."
+
+msgid "打开识别方案管理对话框"
+msgstr "Open the recognition scheme manager"
+
+msgid "打赏"
+msgstr "Donate"
+
+msgid "打赏图片元数据缺失，请重新构建插件"
+msgstr "The donation image metadata is missing; rebuild the add-on"
+
+msgid "打赏图片尺寸异常"
+msgstr "The donation image has unexpected dimensions"
+
+msgid "打赏图片数据损坏"
+msgstr "The donation image data is corrupted"
+
+msgid "打赏图片无法解码"
+msgstr "The donation image could not be decoded"
+
+msgid "打赏图片校验失败，插件文件可能已被篡改"
+msgstr "The donation image failed verification; the add-on files may have been modified"
+
+msgid "打赏图片格式异常"
+msgstr "The donation image has an unexpected format"
+
+msgid "打赏（微信收款二维码）"
+msgstr "Donate (WeChat payment QR code)"
+
+msgid "找不到临时方案的基准方案，无法还原"
+msgstr "The base scheme of the temporary scheme was not found, so it cannot be reverted"
+
+msgid "找不到目标窗口"
+msgstr "Target window not found"
+
+msgid "找不到目标窗口，请先切换到视频窗口"
+msgstr "The target window was not found; switch to the video window first"
+
+msgid "排队朗读"
+msgstr "Queue"
+
+msgid "播报方式"
+msgstr "Speaking mode"
+
+msgid "整个屏幕"
+msgstr "Whole screen"
+
+msgid "整体上下位置"
+msgstr "Vertical position"
+
+msgid "整体左右位置"
+msgstr "Horizontal position"
+
+msgid "整窗识别失败：{error}"
+msgstr "Whole-window recognition failed: {error}"
+
+msgid "整窗识别完成。上下方向键浏览识别结果，高亮框显示将采用的区域；回车使用当前行作为临时方案，Esc 取消。"
+msgstr "Whole-window recognition complete. Use Up and Down to browse the results; the highlight frame shows the region that will be applied. Press Enter to use the current line as the temporary scheme, Escape to cancel."
+
+msgid "整窗识别并选择字幕区域"
+msgstr "Recognise the whole window and choose the subtitle region"
+
+msgid "整窗识别并选择字幕区域支持，在识别到的文字周围额外留出的空白，单位为像素。适当留白可以减少文字被裁掉的情况，通常能提高识别准确率。"
+msgstr "Extra blank space, in pixels, kept around the recognized text by whole-window recognition and subtitle region picking. A little space prevents the lettering from being clipped and usually improves recognition accuracy."
+
+msgid "新字幕的播报方式"
+msgstr "Speaking mode for new subtitles"
+
+msgid "新建"
+msgstr "New"
+
+msgid "新方案"
+msgstr "New scheme"
+
+msgid "方案名称"
+msgstr "Scheme name"
+
+msgid "方案名称不能为空"
+msgstr "The scheme name cannot be empty"
+
+msgid "方案文件 (*.json)|*.json"
+msgstr "Scheme files (*.json)|*.json"
+
+msgid "方案无效：{error}"
+msgstr "Invalid scheme: {error}"
+
+msgid "无法保存识别方案，请检查配置目录是否可写"
+msgstr "Could not save the recognition schemes; check that the configuration directory is writable"
+
+msgid "无法加载 OCR 运行库：{error}"
+msgstr "The OCR runtime could not be loaded: {error}"
+
+msgid "无法加载显卡运行库：{error}"
+msgstr "The graphics runtime could not be loaded: {error}"
+
+msgid "无法开始识别：{reason}"
+msgstr "Recognition could not be started: {reason}"
+
+msgid "无法打开设置窗口，请从 NVDA 菜单的“设置”中打开"
+msgstr "The settings window could not be opened; open Settings from the NVDA menu"
+
+msgid "无法打开识别结果窗口"
+msgstr "The result window could not be opened"
+
+msgid "无法把键盘焦点切到结果窗口，请用 Alt+Tab 切换后再用上下键浏览。"
+msgstr "Keyboard focus cannot be moved to the result window; switch to it with Alt+Tab, then use Up and Down."
+
+msgid "无法把键盘焦点切到编辑窗口，请改用区域编辑的快捷键调整。"
+msgstr "Keyboard focus cannot be moved to the editor; use the region editing shortcuts instead."
+
+msgid "无法捕获画面，可能受保护内容或开启了屏幕幕帘"
+msgstr "The picture cannot be captured; it may be protected content, or the Screen Curtain is on"
+
+msgid "无法捕获窗口画面，可能受保护内容或开启了屏幕幕帘"
+msgstr "The window picture cannot be captured; it may be protected content, or the Screen Curtain is on"
+
+msgid "无法显示打赏二维码：{error}"
+msgstr "The donation QR code could not be shown: {error}"
+
+msgid "无法获取窗口位置，请确认视频窗口没有最小化"
+msgstr "The window position is unavailable; make sure the video window is not minimized"
+
+msgid "无法识别窗口：{reason}"
+msgstr "The window cannot be recognized: {reason}"
+
+msgid "无法读取字典文件：{error}"
+msgstr "The dictionary file cannot be read: {error}"
+
+msgid "无法还原临时方案"
+msgstr "The temporary scheme could not be reverted"
+
+msgid "无法进入区域编辑，请先切换到视频窗口"
+msgstr "The region editor could not be opened; switch to the video window first"
+
+msgid "显卡加速不可用，已改用 CPU：{error}"
+msgstr "Graphics-card acceleration is unavailable, using the CPU instead: {error}"
+
+msgid "显卡加速不可用，请把“使用 GPU 加速”改为自动或关闭：{error}"
+msgstr "Graphics-card acceleration is unavailable; set “Use GPU acceleration” to Automatic or Off: {error}"
+
+msgid "显卡加速（DirectML）"
+msgstr "Graphics-card acceleration (DirectML)"
+
+msgid "显卡检测 + CPU 识别"
+msgstr "Graphics card detection + CPU recognition"
+
+msgid "显卡（检测与识别）"
+msgstr "Graphics card (detection and recognition)"
+
+msgid "替换当前朗读"
+msgstr "Replace the current utterance"
+
+msgid "替换当前朗读（推荐）"
+msgstr "Replace the current utterance (recommended)"
+
+msgid "最短播报字数"
+msgstr "Minimum length"
+
+msgid "最长等待（毫秒，识别不稳定时也播报）"
+msgstr "Maximum wait (ms; speak even if the result is unstable)"
+
+msgid "未找到"
+msgstr "Not found"
+
+msgid "未找到 OCR 模型文件"
+msgstr "No OCR model files were found"
+
+msgid "柠檬黄"
+msgstr "Lemon yellow"
+
+msgid "检测图像长边"
+msgstr "Detection long edge"
+
+msgid "检测精度"
+msgstr "Detection size"
+
+msgid "检测精度（图像长边）"
+msgstr "Detection size (long edge of the image)"
+
+msgid "模型"
+msgstr "Model"
+
+msgid "模型文件不完整：{file}"
+msgstr "The model files are incomplete: {file}"
+
+msgid "模型目录：{path}"
+msgstr "Model directory: {path}"
+
+msgid "正在停止上一次识别，请稍候再试"
+msgstr "Stopping the previous recognition session; please try again in a moment"
+
+msgid "正在识别整个窗口，请稍候"
+msgstr "Recognising the whole window, please wait"
+
+msgid "此版本的 NVDA 不提供 Windows OCR"
+msgstr "This version of NVDA does not provide Windows OCR"
+
+msgid "此版本的 NVDA 不提供 Windows OCR：{error}"
+msgstr "This version of NVDA does not provide Windows OCR: {error}"
+
+msgid "比较时忽略大小写"
+msgstr "Ignore case when comparing"
+
+msgid "比较时忽略标点符号"
+msgstr "Ignore punctuation when comparing"
+
+msgid "比较时忽略空白字符"
+msgstr "Ignore whitespace when comparing"
+
+msgid "没有其他可用的模型"
+msgstr "No other model is available"
+
+msgid "没有可用的识别方案"
+msgstr "No recognition scheme is available"
+
+msgid "没有可用的识别结果"
+msgstr "No recognition result is available"
+
+msgid "没有识别到文字，可以使用区域编辑手动调整"
+msgstr "No text was recognized; adjust the region manually in the region editor"
+
+msgid "玫红"
+msgstr "Rose"
+
+msgid "白色"
+msgstr "White"
+
+msgid "百度OCR 4.0"
+msgstr "Baidu OCR 4.0"
+
+msgid "百度OCR 5.0"
+msgstr "Baidu OCR 5.0"
+
+msgid "百度OCR 6.0"
+msgstr "Baidu OCR 6.0"
+
+msgid "百度飞桨 PP-OCRv4 离线模型。体积小、速度快，适合配置较低的电脑。"
+msgstr "Baidu PaddleOCR PP-OCRv4, an offline model. Small and fast; suitable for slower computers."
+
+msgid "百度飞桨 PP-OCRv5 离线模型。准确率高、速度较快，推荐使用。"
+msgstr "Baidu PaddleOCR PP-OCRv5, an offline model. High accuracy at a reasonable speed; recommended."
+
+msgid "百度飞桨 PP-OCRv6 离线模型。准确率与 5.0 相当、部分画面略好，但模型更大、速度约为 5.0 的六成，适合更看重准确率的电脑。"
+msgstr "Baidu PaddleOCR PP-OCRv6, an offline model. About as accurate as 5.0 and slightly better on some footage, but the models are bigger and it runs at about 60% of the speed of 5.0; for users who care more about accuracy."
+
+msgid "目标窗口不在前台时暂停识别"
+msgstr "Pause while the target window is in the background"
+
+msgid "目标窗口不在前台，已暂停"
+msgstr "The target window is in the background; paused"
+
+msgid "目标窗口已关闭，字幕识别已停止"
+msgstr "The target window was closed; subtitle recognition has been stopped"
+
+msgid "目标窗口已最小化"
+msgstr "The target window is minimized"
+
+msgid "确定"
+msgstr "OK"
+
+msgid "确认删除？"
+msgstr "Delete?"
+
+msgid "窗口"
+msgstr "Window"
+
+msgid "窗口下 1/2"
+msgstr "Lower half of window"
+
+msgid "窗口下 1/3"
+msgstr "Lower third of window"
+
+msgid "窗口下 1/4"
+msgstr "Lower quarter of window"
+
+msgid "第 {index} 行：{text}（上 {top}%，高 {height}%）"
+msgstr "Line {index}: {text} (top {top}%, height {height}%)"
+
+msgid "管理识别方案…"
+msgstr "Manage recognition schemes…"
+
+msgid "精确调整请先开始识别，再打开区域编辑窗口；修改会写入临时方案。"
+msgstr "For fine adjustment, start recognition and open the region editor; changes are written to a temporary scheme."
+
+msgid "系统未安装任何 OCR 语言包"
+msgstr "No OCR language pack is installed"
+
+msgid "结果行粗细（像素）"
+msgstr "Result line thickness (pixels)"
+
+msgid "继续识别"
+msgstr "Resume recognition"
+
+msgid "编辑"
+msgstr "Edit"
+
+msgid "编辑识别方案"
+msgstr "Edit recognition scheme"
+
+msgid "缺少图像库：{error}"
+msgstr "The image library is missing: {error}"
+
+msgid "自动（推荐）"
+msgstr "Automatic (recommended)"
+
+msgid "自定义模型"
+msgstr "Custom model"
+
+msgid "自定义模型目录"
+msgstr "Custom model directory"
+
+msgid "自定义模型目录无效：需要包含 det.onnx、rec.onnx 和 dict.txt"
+msgstr "The custom model directory is invalid; it must contain det.onnx, rec.onnx and dict.txt"
+
+msgid "至少要保留一个识别方案"
+msgstr "At least one recognition scheme must be kept"
+
+msgid "荧光绿"
+msgstr "Neon green"
+
+msgid "设为当前"
+msgstr "Set as current"
+
+msgid "识别已取消"
+msgstr "Recognition was cancelled"
+
+msgid "识别方案"
+msgstr "Recognition scheme"
+
+msgid "识别方案保存字幕区域和识别方式（刷新频率、去重、播报）。在区域编辑窗口的“识别方案”项目里用上下键切换方案；任何修改都会自动写入一个临时方案，不会改动现有方案。在这里可以新建、编辑、排序、导入导出，把临时方案保存为永久方案；如果旧版本改乱了内置方案的区域，选中它并点“恢复内置区域”。识别模型和显卡加速是全局设置，在 NVDA 设置的“字幕识别”里调整。"
+msgstr "Recognition schemes store the subtitle region and the recognition behavior (refresh interval, de-duplication, speech). In the region editor, the recognition scheme item switches schemes with Up and Down; any change is written to a temporary scheme and never modifies an existing one. Here you can create, edit, reorder, import and export schemes, and save a temporary scheme as a permanent one; if an earlier version altered the region of a built-in scheme, select it and choose “Restore built-in region”. The recognition model and graphics-card acceleration are global settings, adjusted in NVDA's Subtitle OCR settings."
+
+msgid "识别方案文件损坏，已恢复内置方案"
+msgstr "The scheme file was damaged; built-in schemes have been restored"
+
+msgid "识别方案文件损坏，已恢复内置方案。原文件已备份为：{path}"
+msgstr "The scheme file was damaged. Built-in schemes have been restored; the original file was backed up as: {path}"
+
+msgid "识别方案管理"
+msgstr "Recognition schemes"
+
+msgid "识别方案：{name}（{basis}）。区域 左 {left}% 上 {top}% 右 {right}% 下 {bottom}%"
+msgstr "Recognition scheme: {name} ({basis}). Region left {left}%, top {top}%, right {right}%, bottom {bottom}%"
+
+msgid "识别模型"
+msgstr "Recognition model"
+
+msgid "识别模型不可用"
+msgstr "The recognition model is unavailable"
+
+msgid "识别模型和显卡加速是全局设置，在 NVDA 设置的“字幕识别”里调整，对这里所有方案生效。"
+msgstr "The recognition model and graphics-card acceleration are global settings, adjusted in NVDA's Subtitle OCR settings; they apply to every scheme listed here."
+
+msgid "识别模型尚未准备好"
+msgstr "The recognition model is not ready"
+
+msgid "识别较慢，已自动降低刷新频率"
+msgstr "Recognition is slow; the refresh interval has been reduced"
+
+msgid "请先切换到要识别的视频窗口"
+msgstr "Switch to the video window you want to recognize first"
+
+msgid "请先打开字幕识别模式"
+msgstr "Turn on subtitle recognition first"
+
+msgid "请先选择一个临时方案"
+msgstr "Select a temporary scheme first"
+
+msgid "请先选择一行识别结果"
+msgstr "Select a recognition result first"
+
+msgid "请先选择导出到的方案文件"
+msgstr "Choose the scheme file to export to first"
+
+msgid "请先选择要导入的方案文件"
+msgstr "Choose the scheme file to import first"
+
+msgid "距{side}右侧"
+msgstr "from the right side of {side}"
+
+msgid "距{side}左侧"
+msgstr "from the left side of {side}"
+
+msgid "距{side}底部"
+msgstr "from the bottom of {side}"
+
+msgid "距{side}顶部"
+msgstr "from the top of {side}"
+
+msgid "跟随 NVDA"
+msgstr "Follow NVDA"
+
+msgid "边框粗细（像素）"
+msgstr "Frame thickness (pixels)"
+
+msgid "运行方式：{mode}"
+msgstr "Runtime: {mode}"
+
+msgid "还原临时方案"
+msgstr "Revert temporary scheme"
+
+msgid "进入或退出识别区域编辑模式"
+msgstr "Enter or leave subtitle region editing"
+
+msgid "连续稳定帧数"
+msgstr "Stable frames"
+
+msgid "连续识别失败（{reason}），已停止字幕识别"
+msgstr "Recognition failed repeatedly ({reason}); subtitle recognition has stopped"
+
+msgid "连续识别失败，已停止字幕识别"
+msgstr "Recognition failed repeatedly; subtitle recognition has been stopped"
+
+msgid "选择字幕区域"
+msgstr "Choose the subtitle region"
+
+msgid "选择方案文件"
+msgstr "Choose a scheme file"
+
+msgid "重命名"
+msgstr "Rename"
+
+msgid "重新检测"
+msgstr "Check again"
+
+msgid "金黄"
+msgstr "Golden yellow"
+
+msgid "青绿"
+msgstr "Teal"
+
+
+msgid "预览引擎仍在停止，请稍候再试；如果长时间无响应，请重启 NVDA"
+msgstr "The preview engine is still stopping; please try again in a moment. If it stays unresponsive for a long time, restart NVDA."
+
+
+msgid "预览：{text}"
+msgstr "Preview: {text}"
+
+msgid "预览：没有识别到文字"
+msgstr "Preview: no text recognized"
+
+msgid "预览：移动区域后会显示识别结果"
+msgstr "Preview: the result appears after the region is moved"
+
+msgid "颜色预览"
+msgstr "Color preview"
+
+msgid "高"
+msgstr "Height"
+
+msgid "高亮边框"
+msgstr "Highlight frame"
+
+msgid "高亮颜色"
+msgstr "Highlight color"
+
+msgid "高亮颜色预览"
+msgstr "Highlight color preview"
+

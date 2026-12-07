@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+addon/globalPlugins/subtitleOCR/_vendor/
+addon/globalPlugins/subtitleOCR/models/
+tools/.cache/
+# Local development environments; never commit a virtualenv or the wheel tree.
+tools/.venv*/
+tools/.pydeps_*/
+tests/out/
+*.log

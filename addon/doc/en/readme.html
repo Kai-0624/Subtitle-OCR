@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Video Subtitle OCR</title>
+<style>
+body { font-family: "Segoe UI", sans-serif; line-height: 1.7; margin: 1.5em; }
+h1 { font-size: 1.5em; }
+h2 { font-size: 1.25em; margin-top: 1.6em; border-bottom: 1px solid #ddd; padding-bottom: 0.2em; }
+h3 { font-size: 1.05em; margin-top: 1.2em; }
+table { border-collapse: collapse; margin: 0.8em 0; }
+th, td { border: 1px solid #bbb; padding: 0.35em 0.7em; text-align: left; vertical-align: top; }
+th { background: #f0f0f0; }
+code { background: #f4f4f4; padding: 0 0.2em; }
+.note { background: #f7f9fc; border-left: 3px solid #7aa7d8; padding: 0.6em 0.9em; margin: 0.8em 0; }
+</style>
+</head>
+<body>
+<h1>Video Subtitle OCR</h1>
+
+<h2>1. Introduction</h2>
+<p>This add-on recognizes subtitles that are permanently embedded in a video picture ("hard subtitles") and reports the result through speech. Recognition is performed entirely on the local computer; no network access and no other add-on is required.</p>
+<p>The add-on captures a user-defined region of the current window at a configurable interval, recognizes the text in that region, and speaks subtitles that are new. Results that differ only slightly from the previous frame are not spoken again, and the various ways in which one subtitle may be recognized are grouped, so each subtitle is read once. When the picture really does change, the next line is spoken even if it differs from the previous one by only a character or two.</p>
+<p>The add-on does not expose a choice of "recognition engine"; only recognition models are offered. The model and the graphics-card acceleration preference are global settings: they apply to all recognition schemes at once and take effect immediately.</p>
+
+<h2>2. Requirements</h2>
+<ul>
+<li>Windows 10 or Windows 11 (64-bit).</li>
+<li>NVDA 2026.1 or later.</li>
+<li>All models except Windows OCR are included with the add-on and require no download.</li>
+</ul>
+
+<h2>3. Getting started</h2>
+<p>Four steps are sufficient for a first configuration.</p>
+<ol>
+<li><strong>Start recognition.</strong> Move focus to the window that is playing the video (windowed or full screen), then press <strong>NVDA+Windows+NumPad Divide</strong>. The message "Subtitle recognition started. Current model: ..." confirms that recognition is running.</li>
+<li><strong>Check the region.</strong> Press <strong>NVDA+Windows+NumPad Multiply</strong> to open the region editor and confirm that the highlighted frame covers the subtitle area. The default scheme, "lower quarter of the window", suits most videos. Press Enter when finished; recognition resumes automatically.</li>
+<li><strong>Watch the video.</strong> No further action is required. New subtitles are spoken as they appear; a subtitle that stays on screen is read only once.</li>
+<li><strong>Stop recognition.</strong> Press <strong>NVDA+Windows+NumPad Divide</strong> again.</li>
+</ol>
+<div class="note">
+<p>If subtitles are not recognized, the cause is usually one of two things: the region does not cover the subtitles, or the model does not suit the picture. For the first, press <strong>NVDA+Shift+Windows+NumPad Multiply</strong> to recognize the whole region once, select the real subtitle line in the result list with the Up and Down arrows, and press Enter. For the second, change the model in the settings.</p>
+</div>
+
+<h2>4. Commands</h2>
+<table>
+<tr><th>Command</th><th>Action</th></tr>
+<tr><td>NVDA+Windows+NumPad Divide</td><td>Start or stop subtitle recognition (recognition mode)</td></tr>
+<tr><td>NVDA+Windows+NumPad Multiply</td><td>Enter or leave region editing (recognition must be running)</td></tr>
+<tr><td>NVDA+Shift+Windows+NumPad Multiply</td><td>Recognise the whole region once and browse the result (recognition must be running)</td></tr>
+<tr><td>NVDA+Windows+NumPad Minus</td><td>Open the recognition scheme manager</td></tr>
+<tr><td>NVDA+Shift+Windows+NumPad Minus</td><td>Open this add-on's settings page directly</td></tr>
+<tr><td>NVDA+Windows+NumPad Plus</td><td>Switch the recognition model (recognition mode is not required)</td></tr>
+<tr><td>In the region editor: Left/Right</td><td>Select the previous or next item</td></tr>
+<tr><td>In the region editor: Up/Down</td><td>Adjust the current item; on the "scheme" item, switch schemes (hold Shift for larger steps)</td></tr>
+<tr><td>In the region editor: Enter, Escape</td><td>Save and resume recognition; cancel the current editing session</td></tr>
+<tr><td>NVDA+Windows+NumPad Enter, NVDA+Windows+NumPad Delete (the decimal point)</td><td>Region editing: save, cancel (also when the editor has no focus)</td></tr>
+</table>
+<p>All commands can be changed in NVDA's Input Gestures dialog.</p>
+
+<h2>5. Recognition models</h2>
+<p>The add-on includes three offline OCR models from Baidu, and can also use the recognizer built into Windows or a model directory supplied by the user. Only one model is active at a time, and all recognition schemes share it.</p>
+
+<h3>5.1 Model list</h3>
+<table>
+<tr><th>Name shown in the add-on</th><th>Model</th><th>Description</th></tr>
+<tr><td>Baidu OCR 5.0</td><td>PP-OCRv5 (Baidu PaddleOCR)</td><td>Default model. High accuracy at a reasonable speed; recommended.</td></tr>
+<tr><td>Baidu OCR 6.0</td><td>PP-OCRv6 (Baidu PaddleOCR)</td><td>The newest generation. About as accurate as 5.0 and slightly better on some footage, but the models are bigger and recognition takes about 1.6 times as long; for users who care more about accuracy and have the performance to spare.</td></tr>
+<tr><td>Baidu OCR 4.0</td><td>PP-OCRv4 (Baidu PaddleOCR)</td><td>Smaller and faster; suitable for slower computers, slightly less accurate than 5.0.</td></tr>
+<tr><td>Windows OCR</td><td>Recogniser built into Windows 10/11</td><td>Requires no model files, but needs the corresponding OCR language pack; does not use graphics-card acceleration.</td></tr>
+<tr><td>Custom model</td><td>Model supplied by the user</td><td>The directory must contain <code>det.onnx</code>, <code>rec.onnx</code> and <code>dict.txt</code>.</td></tr>
+</table>
+<p>The user interface language follows NVDA: an English NVDA shows the names above, a Simplified Chinese NVDA shows 百度OCR 5.0, 百度OCR 6.0, 百度OCR 4.0 and 自定义模型 instead.</p>
+<p>The three Baidu models are taken from the open-source PaddleOCR releases of Baidu; the numbers 4.0, 5.0 and 6.0 correspond to the PP-OCRv4, PP-OCRv5 and PP-OCRv6 generations respectively. The origin and the checksum of every model file are recorded in the add-on's <code>vendor_manifest.json</code>.</p>
+<p>With 6.0, if the lettering is very small or the picture is blurry, set "Detection precision (long side of the image)" to 1280 in the settings: detection becomes steadier at the cost of a little more time per frame.</p>
+
+<h3>5.2 Switching the model</h3>
+<p><strong>NVDA+Windows+NumPad Plus</strong> cycles through the available models. Only the model name is announced (for example "Baidu OCR 4.0"). The model is a global setting: a change applies immediately to a session that is already running, and otherwise applies the next time recognition starts.</p>
+
+<h3>5.3 Graphics-card acceleration</h3>
+<p>The settings offer a single "Use GPU acceleration" option with the values "Automatic", "On" and "Off".</p>
+<ul>
+<li><strong>Automatic</strong> (default): use the graphics card when the computer supports it, otherwise the CPU.</li>
+<li><strong>On</strong>: require the graphics card. If the computer or the bundled runtime cannot provide it, the add-on reports that recognition cannot start instead of silently falling back to the CPU.</li>
+<li><strong>Off</strong>: CPU only, the most compatible choice.</li>
+</ul>
+<p>When enabled, text detection (finding the subtitle lines) runs on the graphics card and usually takes about 4-6 milliseconds per frame instead of 20-40 milliseconds on the CPU. Whether text recognition itself runs on the graphics card is decided by a one-time measurement on the user's own computer: the graphics card is used only when it is measurably faster, and the result is cached for the current NVDA session, so enabling graphics-card acceleration is never slower than CPU only. The first use on the graphics card includes a short warm-up. The start announcement and "Check again" in the settings report the actual mode: "graphics card (detection and recognition)", "graphics card detection + CPU recognition", or "CPU". Any DirectX 12 graphics card from NVIDIA, AMD or Intel is supported; CUDA is not required. Windows OCR does not use graphics-card acceleration.</p>
+
+<h2>6. The recognition region</h2>
+<p>The region is stored as a proportion of a reference rectangle rather than in fixed pixels. The reference rectangle is either the client area of the target window or the whole monitor. Moving, resizing or maximising the window, or moving it to another monitor, therefore requires no new configuration.</p>
+
+<h3>6.1 The region editor</h3>
+<p>Press <strong>NVDA+Windows+NumPad Multiply</strong> to open the region editor. The editor holds the keyboard focus, so during editing the arrow keys never reach the video player and cannot seek, skip or change the volume.</p>
+<p>The window contains nine items. The Left and Right arrows select an item; the Up and Down arrows adjust it.</p>
+<table>
+<tr><th>Item</th><th>Up arrow</th><th>Down arrow</th></tr>
+<tr><td>Recognition scheme</td><td colspan="2">Switch recognition schemes (Up and Down work while this item is selected)</td></tr>
+<tr><td>Top edge</td><td>Move up</td><td>Move down</td></tr>
+<tr><td>Bottom edge</td><td>Move up</td><td>Move down</td></tr>
+<tr><td>Left edge</td><td>Move left</td><td>Move right</td></tr>
+<tr><td>Right edge</td><td>Move right (value increases)</td><td>Move left (value decreases)</td></tr>
+<tr><td>Vertical position</td><td>Move up</td><td>Move down</td></tr>
+<tr><td>Horizontal position</td><td>Move left</td><td>Move right</td></tr>
+<tr><td>Width</td><td>Grow on both sides</td><td>Shrink on both sides</td></tr>
+<tr><td>Height</td><td>Grow on both sides</td><td>Shrink on both sides</td></tr>
+</table>
+<p>Holding Shift multiplies the step by ten. An adjustment announces the item name together with the new value, and the item name is not repeated separately. The first time an item is selected in a session, a short note on the direction of the Up and Down arrows is appended to the same announcement. A message is given when an edge reaches the boundary of the window or monitor.</p>
+<p>Press Enter to save and resume recognition, or Escape to cancel the current editing session.</p>
+
+<h3>6.2 Selecting a real subtitle line</h3>
+<p><strong>NVDA+Shift+Windows+NumPad Multiply</strong> recognizes the whole region once and opens a result list. Each entry is one recognized line; the cyan frame marks the current entry and the yellow frame marks the region that would be adopted, margins included. Use the Up and Down arrows to browse, press Enter to adopt the current line as the temporary region and resume recognition, or press Escape to cancel.</p>
+
+<h2>7. Recognition schemes</h2>
+<p>A scheme stores the recognition region, the refresh interval, the de-duplication parameters and the speech behavior. The recognition model and the acceleration preference are global settings and are not stored in a scheme.</p>
+<ul>
+<li><strong>Preset schemes</strong>: lower half, lower third, lower quarter (default) and whole screen.</li>
+<li><strong>Temporary scheme</strong>: the first change made to any scheme creates a temporary copy whose name ends with "(temporary)"; the original scheme is left untouched, and all further changes apply to the copy.</li>
+<li><strong>Scheme manager</strong>: opened with <strong>NVDA+Windows+NumPad Minus</strong>. It can create, duplicate, rename, edit, delete, reorder and activate schemes, import and export them as JSON, save a temporary scheme as a permanent one, and restore a scheme to its base.</li>
+</ul>
+<p>In the region editor, Escape undoes the current editing session and deletes a temporary scheme created during it, while Enter keeps the temporary scheme. Earlier versions modified the built-in schemes directly; if a preset region has been altered, select it in the scheme manager and choose "Restore built-in region". This is never done automatically, so that a region adjusted on purpose is not overwritten.</p>
+
+<h2>8. Settings</h2>
+<p>Press <strong>NVDA+Shift+Windows+NumPad Minus</strong> to open the settings page directly, or use NVDA menu → Preferences → Settings → Subtitle OCR.</p>
+
+<h3>8.1 Recognition model</h3>
+<ul>
+<li><strong>Recognition model</strong>: the model to use. No long description is shown below the list, because a screen reader would repeat it on every focus change; see section 5 for the differences between the models.</li>
+<li><strong>Custom model directory</strong>: used when "Custom model" is selected; it must contain the three model files.</li>
+<li><strong>Use GPU acceleration</strong>: Automatic, On or Off; see section 5.3 for details.</li>
+<li><strong>Windows OCR language</strong>: the language used by Windows OCR; by default it follows NVDA.</li>
+<li><strong>Check again</strong>: re-checks whether the current model is usable and speaks the result, the reason when it is not usable, the model directory and the actual runtime mode (graphics card (detection and recognition), graphics card detection + CPU recognition, or CPU). No such text is shown permanently in the panel, so a screen reader does not repeat it on every focus change.</li>
+</ul>
+
+<h3>8.2 Refresh and recognition</h3>
+<ul>
+<li><strong>Refresh interval</strong>: time between two capture-and-recognize passes, 300 milliseconds by default. A shorter interval reacts faster and uses more CPU.</li>
+<li><strong>Detection size</strong>: the length of the long edge to which the image is scaled before detection. Increase it for large lettering, decrease it to reduce CPU load.</li>
+<li><strong>Prefer Windows Graphics Capture</strong>: enable when a player yields a blank or black picture with the regular capture method.</li>
+<li><strong>Pause while the target window is in the background</strong>: enabled by default, so that text in other windows is not recognized.</li>
+<li><strong>Live preview while editing the region</strong>: shows recognition of the region inside the region editor.</li>
+<li><strong>Suspend the Screen Curtain while recognizing</strong>: enabled by default. The Screen Curtain makes some capture methods return a black picture; the add-on only suspends it for the duration of the session and restores it afterwards, without changing the saved Screen Curtain setting.</li>
+<li><strong>Suspend the Magnifier while recognizing</strong>: enabled by default. The NVDA Magnifier repaints the screen, so a capture would show the zoomed desktop instead of the video; the add-on only suspends it for the duration of the session and restores it afterwards, without changing the saved Magnifier setting.</li>
+</ul>
+
+<h3>8.3 Margins for whole-window recognition and picking</h3>
+<p>When a subtitle line is adopted from the whole-window result list, the new region is built from the box of that line. A box that touches the lettering clips ascenders, descenders and the anti-aliased edges of the glyphs, which lowers recognition accuracy. A little blank space around the text avoids this:</p>
+<ul>
+<li><strong>Vertical margin</strong>: pixels kept above and below the text, 10 by default.</li>
+<li><strong>Horizontal margin</strong>: pixels kept to the left and right of the text, 15 by default.</li>
+</ul>
+<p>The range is 0 to 200 pixels; 0 makes the region touch the recognized box. The margins apply as soon as a line is picked, and the yellow frame in the result window already shows the padded region, so what is shown is what will be used. If subtitles are long or change length a lot, increase the horizontal margin so that a later, longer subtitle still falls inside the region.</p>
+
+<h3>8.4 Highlight frame</h3>
+<p>The highlight color is chosen from sixteen high-contrast presets with a color preview. The outline is always black and the result line always cyan. The thickness of the frame, the outline and the result line can be adjusted; changes apply the next time the frame is drawn.</p>
+
+<h3>8.5 De-duplication and speech</h3>
+<ul>
+<li><strong>Change threshold</strong>: the proportion of differing characters tolerated before a line counts as a new subtitle. A larger value is less sensitive and therefore reads one subtitle once even with noisy recognition.</li>
+<li><strong>Stable frames</strong>: how many consecutive frames a subtitle must appear in before it is spoken.</li>
+<li><strong>Minimum length</strong>: results shorter than this are not spoken.</li>
+<li><strong>Maximum wait</strong>: even if the result never stabilises, the best current result is spoken after this time (600 milliseconds by default).</li>
+<li><strong>Pause OCR while the subtitle is unchanged</strong>: while the lettering fingerprint does not change, recognition is suspended for this long (600 milliseconds by default); 0 disables the pause.</li>
+<li><strong>Speaking mode for new subtitles</strong>: replace the current utterance (default) or queue it.</li>
+<li><strong>Ignore punctuation, whitespace and case when comparing</strong>: suppresses different recognition variants of the same subtitle.</li>
+</ul>
+
+<h3>8.6 Performance and memory</h3>
+<ul>
+<li><strong>Low memory mode</strong>: disables the memory pool, reduces the number of threads and lowers the detection size.</li>
+<li><strong>Memory limit</strong>: recognition stops with a message when this is exceeded; 1200 MB by default.</li>
+<li><strong>CPU threads</strong>: 0 lets the add-on choose.</li>
+<li><strong>Debug logging</strong>: records recognition timings and results in the NVDA log (this may include the recognised subtitle text); enable only while investigating a problem.</li>
+</ul>
+<p>Settings apply as soon as they are saved. The model and the acceleration preference rebuild the recognizer, and the refresh interval, de-duplication parameters and speaking mode also apply to a session that is already running.</p>
+
+<h3>8.7 Donation</h3>
+<p>The bottom of the settings panel has a "Donate (WeChat payment QR code)" button. Pressing it shows a full-screen black window with the WeChat payment QR code and a short hint on the current monitor, so it can be scanned with a phone. Press Escape, Enter or Space, or click the window, to close it; focus returns to the settings panel. The QR image is embedded in the add-on and its integrity is checked before it is shown (hash, byte size and dimensions); if the check fails, an error is spoken instead of showing a wrong image.</p>
+
+<h2>9. How de-duplication works</h2>
+<p>De-duplication operates on "subtitle events" rather than on single recognition results. While one subtitle is on screen it may be recognized in several slightly different ways; the add-on groups these into one event and reads it once, once it is stable, and only starts the next event when the subtitle has really changed. Picture noise, compression artefacts and background movement therefore do not cause repeated speech.</p>
+
+<h2>10. Performance and resource use</h2>
+<ul>
+<li>Only the recognition region is captured, never the whole window.</li>
+<li>Frames identical to the previous one are skipped, and recognition is suspended while the lettering fingerprint is unchanged.</li>
+<li>Only one recognition runs at a time; the refresh interval is reduced automatically when recognition becomes slow.</li>
+<li>During long periods without subtitles the refresh interval is reduced and restored as soon as the picture changes.</li>
+<li>Models are loaded on first use and therefore do not slow down NVDA's start-up; memory is released after recognition has been stopped for a while.</li>
+</ul>
+
+<h2>11. Troubleshooting</h2>
+<h3>11.1 Nothing is spoken after recognition starts</h3>
+<ul>
+<li>Check that the region covers the subtitles. <strong>NVDA+Shift+Windows+NumPad Multiply</strong> shows whether the whole region can be recognized at all.</li>
+<li>Check that the target window is in the foreground and that no conflicting option is enabled.</li>
+<li>If the picture is black, the add-on reports this once when recognition starts.</li>
+</ul>
+<h3>11.2 "Recognition could not be started"</h3>
+<p>The selected model is usually not usable. If "Use GPU acceleration" is set to "On", confirm that the computer supports graphics-card acceleration, or set it to "Automatic". The "Check again" button in the settings speaks the reason.</p>
+<h3>11.3 Subtitles are repeated or delayed</h3>
+<p>Lower the change threshold or the stable frame count, and shorten the refresh interval. If CPU load is high, choose a smaller model or turn graphics-card acceleration off.</p>
+<h3>11.4 Windows OCR is unavailable</h3>
+<p>Windows OCR requires the corresponding OCR language pack. If it is not installed, use one of the offline Baidu models instead.</p>
+
+<h2>12. Known limitations</h2>
+<ul>
+<li>DRM-protected pictures and windows that are completely covered by another window cannot be recognized.</li>
+<li>Recognition only works while the target window is visible, and by default it pauses while that window is in the background.</li>
+<li>The region editor and the result list hold the keyboard focus while open and return it to the video window when they close.</li>
+<li>The user interface is available in Simplified Chinese and English and follows NVDA's interface language.</li>
+</ul>
+
+<h2>13. License and third-party components</h2>
+<p>This add-on is released under version 2 or later of the GNU General Public License. It bundles numpy, onnxruntime, DirectML and the Baidu PaddleOCR PP-OCR model files; the license and origin of each component are listed in <code>THIRD_PARTY_NOTICES.md</code> in the add-on directory.</p>
+</body>
+</html>

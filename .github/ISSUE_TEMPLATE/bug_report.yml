@@ -1,0 +1,102 @@
+name: 缺陷报告
+description: 识别错误、朗读异常、崩溃或其他不符合预期的行为
+title: "[缺陷] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请先确认使用的是 [最新版本](https://github.com/Kai-0624/Subtitle-OCR/releases)，并搜索是否已有相同问题。
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 一句话说明发生了什么。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 尽量写成可以照着操作的步骤。
+      placeholder: |
+        1. 打开……
+        2. 按 NVDA+Windows+数字键盘斜杠……
+        3. ……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      description: 如果有 NVDA 语音日志或错误信息，请一并粘贴。
+    validations:
+      required: true
+  - type: input
+    id: addon_version
+    attributes:
+      label: 插件版本
+      placeholder: 例如 0.9.8
+    validations:
+      required: true
+  - type: input
+    id: nvda_version
+    attributes:
+      label: NVDA 版本
+      placeholder: 例如 2026.3
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows 版本
+      placeholder: 例如 Windows 11 24H2（64 位）
+    validations:
+      required: true
+  - type: dropdown
+    id: model
+    attributes:
+      label: 使用的识别模型
+      options:
+        - 百度OCR 5.0（默认）
+        - 百度OCR 6.0
+        - 百度OCR 4.0
+        - Windows OCR
+        - 自定义模型
+        - 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: acceleration
+    attributes:
+      label: GPU 加速设置
+      options:
+        - 自动
+        - 开
+        - 关
+        - 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 截图、录屏、日志或其他可能有帮助的内容。
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已经在最新版本上复现过这个问题。
+          required: true
+        - label: 我已经搜索过现有 Issue，没有发现重复报告。
+          required: true
