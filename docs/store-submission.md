@@ -1,6 +1,6 @@
 # 发布到 NVDA 附加组件商店
 
-本文件是 0.9.8 的发布清单，记录建仓库、推送、创建 Release 和提交商店的步骤。当前仓库先设为 **Private**；商店要求匿名可下载，因此在提交商店前必须把仓库改为 Public。
+本文件是 0.9.8 的发布清单，记录建仓库、推送、创建 Release 和提交商店的步骤。0.9.8 已提交商店：Issue [#13583](https://github.com/nvaccess/addon-datastore/issues/13583)，PR [#13585](https://github.com/nvaccess/addon-datastore/pull/13585)。仓库已设为 Public。
 
 - 插件 ID：`subtitleOCR`
 - 版本：`0.9.8`，通道：`stable`
@@ -14,7 +14,7 @@
 
 1. 打开 <https://github.com/new>。
 2. **Repository name** 直接填 `Subtitle-OCR`（带连字符，不要填带空格的写法）。仓库名必须与 `manifest.ini` 里 `url`、以及下面所有下载地址一致，否则商店条目的主页链接会 404；如果你非要用别的名字，改完仓库名后必须同步改 `manifest.ini` 的 `url` 并重新构建。
-3. 选 **Private**（当前阶段；提交商店前再改成 Public）。
+3. 选 **Public**（商店要求匿名下载；可以先建 Private 做准备工作，但在提交商店前必须改为 Public）。
 4. **不要**勾选 “Add a README file”、“Add .gitignore”、“Choose a license”——仓库必须是空的，否则第一次推送会被拒绝。
 5. 点 **Create repository**。
 
@@ -108,3 +108,12 @@ C8674C15FF855143C1B89DFF12EA619CDAF94B72F053887B53356634127B50E9
 - 下载 URL 为 https 且以 `.nvda-addon` 结尾。
 
 唯一没有离线验证的是“公网能否真的下载到这个文件并匹配哈希”，这要等第 3 步的 Release 建好之后才能确认。
+
+## 9. 0.9.8 提交状态（2026-12-07）
+
+- 仓库已转为 **Public**，匿名下载 Release 资产返回 HTTP 200。
+- 商店 Issue：[#13583](https://github.com/nvaccess/addon-datastore/issues/13583)，已自动加上 `autoSubmissionFromIssue` 标签。
+- 自动生成的 PR：[#13585](https://github.com/nvaccess/addon-datastore/pull/13585)，新增 `addons/subtitleOCR/0.9.8.json`；自动校验和 pre-commit 检查全部通过。
+- VirusTotal：0 malicious / 0 suspicious，6 type-unsupported，67 undetected。
+- 社区讨论帖：[#13584](https://github.com/nvaccess/addon-datastore/discussions/13584)。
+- 因为这是该插件 ID 的首次提交，还需要 NV Access 人工批准 submitter（官方说明最长约 2 周）。批准后若校验仍通过，PR 会自动合并，插件随后出现在附加组件商店。
